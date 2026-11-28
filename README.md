@@ -26,14 +26,6 @@ A JavaFX desktop application for calculating vehicle loan payments, managing cus
 - **JavaFX Properties and Bindings:** Synchronizes model data with UI components.
 - **Interfaces and Encapsulation:** Separates loan calculation logic from its implementation.
 
-## UML Class Diagram
-
-![UML Class Diagram](docs/uml-diagram.png)
-
-## Screenshots
-
-![Loan Calculator](docs/screenshots/loan-calculator.png)
-
 ## Project Background
 
 Developed independently as part of an academic project at Seneca Polytechnic, with a focus on object-oriented programming, software architecture, and desktop application development.
