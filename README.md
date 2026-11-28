@@ -28,7 +28,7 @@ A JavaFX desktop application for calculating vehicle loan payments, managing cus
 
 ## UML Class Diagram
 
-![UML Class Diagram](/UML_diagram.png)
+![UML Class Diagram](/UML_Diagram.png)
 
 ## Project Background
 
