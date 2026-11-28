@@ -3,6 +3,10 @@
 
 A JavaFX desktop application for calculating vehicle loan payments, managing customer and vehicle information, and generating amortization schedules.
 
+## Demo
+
+[Watch the application demonstration](https://youtu.be/TbXTR4QyAvo)
+
 ## Features
 
 - User registration and login.
